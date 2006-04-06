@@ -43,4 +43,4 @@
 #define PY_ARRAY_UNIQUE_SYMBOL PyTrilinos
 #include <Numeric/arrayobject.h>
 
-#endif // numeric_include
+#endif // NUMERIC_INCLUDE_H
