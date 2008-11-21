@@ -36,7 +36,10 @@
 #include "LOCA_MultiContinuation_FiniteDifferenceGroup.H"
 
 // Extra includes due to importing LOCA.Continuation.i below
-#include "LOCA_Continuation_FiniteDifferenceGroup.H"
+//#include "LOCA_Continuation_FiniteDifferenceGroup.H"
+
+// Local includes
+#include "NumPyImporter.h"
 %}
 
 // Ignore/renames
