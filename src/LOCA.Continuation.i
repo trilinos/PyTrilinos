@@ -57,7 +57,7 @@
 
 // Import base class declarations
 %import "NOX.Abstract.i"
-%import "NOX_StatusTest_Generic.H"
+%import "NOX.StatusTest.i"
 
 // LOCA interface includes
 //%include "LOCA_Continuation_AbstractGroup.H"
