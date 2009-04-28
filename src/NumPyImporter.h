@@ -31,8 +31,8 @@
 
 #include "numpy_include.h"
 
-// Singleton class that ensures that the numpy function import_array()
-// gets called.
+// Singleton class that ensures that the numpy (macro) function
+// import_array() gets called once and only once.
 
 class NumPyImporter
 {
@@ -53,6 +53,6 @@ private:
 };
 
 // Static initialization
-NumPyImporter NumPyImporter::m_singleton;
+//NumPyImporter NumPyImporter::m_singleton;
 
 #endif // NUMPYIMPORTER_H
