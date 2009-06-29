@@ -199,13 +199,13 @@ AUTOMAKE_OPTIONS = foreign
 ACLOCAL_AMFLAGS = -I config
 EXTRA_DIST = definition testutil.src \
 	     testAmesos.src testAnasazi.src testAztecOO.src \
-	     testEpetraExt_Coloring.src testEpetra_BlockMap.src \
-	     testEpetra_Comm.src testEpetra_CompObject.src \
-	     testEpetra_CrsGraph.src testEpetra_CrsMatrix.src \
-	     testEpetra_FEVector.src testEpetra_ImportExport.src \
-	     testEpetra_IntSerialDense.src testEpetra_IntVector.src \
-	     testEpetra_LinearProblem.src testEpetra_LocalMap.src \
-	     testEpetra_Map.src testEpetra_MapColoring.src \
+	     testEpetraExt_Coloring.src testEpetraExt_Property.src \
+	     testEpetra_BlockMap.src testEpetra_Comm.src \
+	     testEpetra_CompObject.src testEpetra_CrsGraph.src \
+	     testEpetra_CrsMatrix.src testEpetra_FEVector.src \
+	     testEpetra_ImportExport.src testEpetra_IntSerialDense.src \
+	     testEpetra_IntVector.src testEpetra_LinearProblem.src \
+	     testEpetra_LocalMap.src testEpetra_Map.src testEpetra_MapColoring.src \
 	     testEpetra_MultiVector.src testEpetra_Object.src \
 	     testEpetra_SerialDense.src testEpetra_Util.src \
 	     testEpetra_Vector.src testGaleri_CrsMatrices.src \
@@ -235,7 +235,7 @@ MAINTAINERCLEANFILES = Makefile.in
 @HAVE_PYTRILINOS_EPETRA_TRUE@	       testEpetra_Util.py testEpetra_Vector.py
 
 @HAVE_PYTRILINOS_TRIUTILS_TRUE@TRIUTILS_TESTS = testTriUtils.py
-@HAVE_PYTRILINOS_EPETRAEXT_TRUE@EPETRAEXT_TESTS = testEpetraExt_Coloring.py
+@HAVE_PYTRILINOS_EPETRAEXT_TRUE@EPETRAEXT_TESTS = testEpetraExt_Coloring.py testEpetraExt_Property.py
 @HAVE_PYTRILINOS_AZTECOO_TRUE@AZTECOO_TESTS = testAztecOO.py
 @HAVE_PYTRILINOS_GALERI_TRUE@GALERI_TESTS = testGaleri_CrsMatrices.py testGaleri_Maps.py
 @HAVE_PYTRILINOS_AMESOS_TRUE@AMESOS_TESTS = testAmesos.py
