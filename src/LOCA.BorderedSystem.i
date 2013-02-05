@@ -30,28 +30,4 @@
 
 %module(package="PyTrilinos.LOCA") BorderedSystem
 
-%{
-// Teuchos include
-#include "PyTrilinos_Teuchos_Util.h"
-
-#include "LOCA_BorderedSystem_AbstractGroup.H"
-
-// Local includes
-#define NO_IMPORT_ARRAY
-#include "numpy_include.h"
-
-// Namespace flattening
-using Teuchos::RCP;
-%}
-
-// Standard exception handling
-%include "exception.i"
-
-// Ignore/renames
-%ignore *::operator=;
-
-// Trilinos module imports
-%import "Teuchos.i"
-%import "NOX.Abstract.i"
-
-%include "LOCA_BorderedSystem_AbstractGroup.H"
+%include "LOCA.BorderedSystem_Content.i"
