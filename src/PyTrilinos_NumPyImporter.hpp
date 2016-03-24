@@ -45,6 +45,14 @@
 
 #include "numpy_include.hpp"
 
+#if PY_VERSION_HEX >= 0x03000000
+#  define import_array_type void*
+#  define return_value NULL
+#else
+#  define import_array_type void
+#  define return_value 
+#endif
+
 namespace PyTrilinos
 {
 
@@ -53,10 +61,16 @@ namespace PyTrilinos
 
 class NumPyImporter
 {
+  static import_array_type import_array_method()
+  {
+    import_array();
+    return return_value;
+  }
+
 protected:
   // These are protected instead of private to keep compilers happy.
   ~NumPyImporter() { }
-  NumPyImporter() {import_array();}
+  NumPyImporter() {import_array_type result = import_array_method();}
 
 private:
   NumPyImporter(const NumPyImporter & a_ref);
